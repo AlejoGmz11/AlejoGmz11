@@ -1,6 +1,7 @@
 # Alejo Gomez
 
-**Software engineering student · Full Stack (Java / Angular) · Containers & observability**
+**Full Stack student dev · Java / Angular · Containers & observability**
+Tecnicatura Universitaria en Programación — UTN FRC (Córdoba)
 Córdoba, Argentina · Open to remote / hybrid · [LinkedIn](https://www.linkedin.com/in/ruben-alejo-gomez-20224a284/)
 
 ---
@@ -66,7 +67,7 @@ course organization and is not public, so this is a summary of my part.
 
 ## Resumen en español
 
-Estudiante de ingeniería de software en Córdoba. Desarrollo Full Stack con Java y Angular, con foco en
+Estudiante de la Tecnicatura Universitaria en Programación (UTN FRC), en Córdoba. Desarrollo Full Stack con Java y Angular, con foco en
 contenedores (Docker multi-stage, Nginx), Kubernetes (probes de readiness/liveness) y observabilidad
 (OpenTelemetry). En el proyecto de la universidad hice interfaces de chat y notificaciones en tiempo real,
 vistas de métricas y reportes, y reutilicé un UI kit estandarizado. Trabajo con PRs, code review y
