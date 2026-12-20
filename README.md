@@ -14,7 +14,7 @@ how they get shipped: containerized, health-checked and observable.
 - **Frontend:** real-time chat and notification interfaces, user metrics and report views, built on a shared Angular UI kit instead of one-off components.
 - **Delivery:** multi-stage Docker builds, Nginx serving a SPA as a reverse proxy, Kubernetes readiness/liveness probes, OpenTelemetry Collector.
 - **Team practice:** pull-request reviews and regression verification on `develop` before merging.
-- **Workflow:** I use AI assistants (Claude, Cursor, Gemini, Antigravity) for code audits, PR/issue review and UI prototyping. I review and test what they produce.
+- **Workflow:** I use AI assistants (Claude, Gemini, Antigravity) for code audits, PR/issue review and UI prototyping. I review and test what they produce.
 
 ## Tech Stack
 
@@ -46,7 +46,6 @@ how they get shipped: containerized, health-checked and observable.
 
 **AI-assisted workflow**
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ## Public projects
